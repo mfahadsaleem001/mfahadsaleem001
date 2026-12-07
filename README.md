@@ -47,7 +47,7 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 
 ---
 
-## 💼 Professional Experience
+## 💼 PROFESSIONAL EXPERIENCE
 
 ### 🐍 Backend Developer Intern — Developers Hub Corporation
 
@@ -70,55 +70,15 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 
 ---
 
-# 🧠 Technical Skills
+# 🧠 TECHNICAL SKILLS
 
 <div align="center">
 
-### 💻 Programming & Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,flask,fastapi"/>
-</p>
-
-**Python · C++ · Flask · FastAPI · REST APIs**
-
-<br>
-
-### 🤖 Artificial Intelligence & Machine Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-</p>
-
-**Scikit-learn · TensorFlow · PyTorch · NLP · Generative AI · LLM Applications**
-
-<br>
-
-### 📊 Data & AI Libraries
-
-**Pandas · NumPy · NLTK · BeautifulSoup · Hugging Face**
-
-<br>
-
-### 🔌 AI APIs
-
-**OpenAI API · Google Gemini API**
-
-<br>
-
-### 🗄️ Databases
-
-**SQLite · MySQL · PostgreSQL**
-
-<br>
-
-### ⚙️ Tools & Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker"/>
-</p>
-
-**Git · GitHub · VS Code · Linux · Docker**
+**Programming Languages:** Python, C++  
+**Backend Development:** Flask, FastAPI  
+**Databases:** SQL, SQLite, PostgreSQL  
+**Machine Learning:** Scikit-learn, TensorFlow, PyTorch  
+**Development Tools:** Git, GitHub  
 
 </div>
 
@@ -331,19 +291,15 @@ Certificate
 
 <td align="center" width="50%">
 
-<br>
-
-### 🤖 AI With Python
-
-<br>
-
-<a href="https://github.com/mfahadsaleem001/mfahadsaleem001/blob/main/assets/certificates/AI%20With%20Python_Certificate.pdf">
-<img src="https://img.shields.io/badge/📄%20View%20Certificate%20PDF-2563EB?style=for-the-badge&logoColor=white"/>
-</a>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/ai-with-python-certificate.png" width="340" alt="AI With Python Certificate"/>
 
 <br><br>
 
-<b>AI With Python Certification</b>
+<b>AI With Python</b>
+
+<br>
+
+Certification
 
 </td>
 
@@ -397,7 +353,6 @@ Certificate
 ### 💡 Building Intelligent Solutions with Python & AI
 
 <br>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:3B82F6,100:2563EB&height=120&section=footer"/>
 
 </div>
