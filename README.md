@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:3B82F6,100:4F46E5&height=230&section=header&text=Muhammad%20Fahad%20Saleem&desc=SOFTWARE%20ENGINEER&descAlignY=58&fontSize=42&fontColor=ffffff&descSize=21&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:3B82F6,100:4F46E5&height=230&section=header&text=Muhammad%20Fahad%20Saleem&desc=PYTHON%20DEVELOPER%20%7C%20BACKEND%20%7C%20AI%20ENGINEERING&descAlignY=58&fontSize=38&fontColor=ffffff&descSize=18&animation=fadeIn&fontAlignY=35"/>
 
 # Muhammad Fahad Saleem
 
-### Software Engineer · AI & Python Developer · AI & ML Enthusiast
+### Python Developer · Backend Development · AI Engineering · Wah Cantt, Pakistan
 
 <p>
   <a href="https://mfahadsaleem001.github.io/portfolio/">
@@ -20,7 +20,7 @@
 
 <p>
   <a href="mailto:mfahadsaleem001@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-mfahadsaleem001@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=mfahadsaleem001&label=Profile%20Views&color=2563EB&style=flat-square"/>
 </p>
@@ -31,17 +31,15 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Final Year Software Engineering student and AI & Python Developer** focused on building practical software, intelligent applications, and AI-powered solutions.
+Final-year **BS Software Engineering** student at the **University of Haripur** with practical experience in **Python development, backend engineering, and AI workflows**.
 
-My development journey started with **Python backend development and software engineering**, and gradually expanded into **Artificial Intelligence, Machine Learning, NLP, Generative AI, and AI-powered APIs**.
-
-I enjoy turning ideas into working products — from backend systems and APIs to AI applications and full-stack projects.
+Completed a remote **Backend Developer** internship (Python, Flask, SQLite) and an on-site **AI Engineer** internship (Python, Pandas, NumPy). Built practical applications using APIs, browser automation, and AI tools including **OpenAI, Groq, and Google Gemini**.
 
 <div align="center">
 
-|       🎓 Education      | 🤖 AI Focus | 🐍 Backend |        🚀 Goal       |
-| :---------------------: | :---------: | :--------: | :------------------: |
-| BS Software Engineering |   AI & ML   |   Python   | Intelligent Software |
+| 🎓 Education | 📍 Location | 🤖 AI & Data | 🐍 Backend |
+| :----------: | :---------: | :----------: | :--------: |
+| BS Software Engineering (University of Haripur, 2023 – Present) | Wah Cantt, Pakistan | Python, Pandas, NumPy, ML & LLMs | Python, Flask, FastAPI, SQL |
 
 </div>
 
@@ -51,22 +49,17 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 
 ### 🐍 Backend Developer Intern — Developers Hub Corporation
 
-**Remote · Dec 2025 – Feb 2026**
+**Dec 2025 – Feb 2026 · Remote**
 
-- Developed backend functionality for an e-commerce application using **Python & Flask**
-- Worked with SQL and database integration
-- Implemented backend logic and API functionality
-- Used **Git & GitHub** for version control and collaboration
+- Developed backend features for **NovaCart**, an electronics e-commerce application, using **Python** and **Flask**.
+- Used **SQLite** for database storage and implemented product display along with basic payment-related features.
 
-### 🤖 AI Specialist Intern — Glaxit Software House
+### 🤖 AI Engineer Intern — Glaxit Software House
 
-**On-site · Jun 2026 – Sep 2026**
+**Jun 2026 – Sep 2026 · On-site**
 
-- Worked with Machine Learning, NLP and AI data pipelines
-- Built AI/ML APIs using **FastAPI**
-- Worked with **Docker-based model deployment and containerization**
-- Implemented automation, evaluation and monitoring workflows
-- Developed practical AI-focused solutions
+- Worked with **Python** fundamentals and gained practical exposure to Python-based AI development workflows.
+- Used **Pandas** for data processing and **NumPy** for numerical work and array operations.
 
 ---
 
@@ -130,7 +123,7 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 ### Artificial Intelligence
 
 Machine Learning
-Deep Learning
+Data Processing
 AI Applications
 
 </td>
@@ -141,9 +134,9 @@ AI Applications
 
 ### Generative AI
 
-LLM Applications
-NLP
-AI Assistants
+LLM Integrations
+Context-Aware Replies
+Study & Career AI
 
 </td>
 
@@ -153,21 +146,21 @@ AI Assistants
 
 ### Python Engineering
 
-Backend Development
-REST APIs
+Backend APIs
+Web Scraping
 Automation
 
 </td>
 
 <td align="center" width="25%">
 
-### 🚀
+### 🗄️
 
-### AI Deployment
+### Data & Persistence
 
-FastAPI
-Docker
-Production AI
+SQL & SQLite
+PostgreSQL
+Structured Workflows
 
 </td>
 
@@ -184,9 +177,9 @@ Production AI
 
 ### 🤖 Auto Reply AI Chatbot
 
-AI-powered chatbot designed to generate intelligent automated replies.
+AI-powered WhatsApp auto-reply system that reads conversations, understands context, generates automated replies, and sends them without manual typing.
 
-**Python · NLP · AI APIs**
+**Python · OpenAI · Groq · PyAutoGUI**
 
 <a href="https://github.com/mfahadsaleem001/auto-reply-ai-chatbot">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -196,9 +189,9 @@ AI-powered chatbot designed to generate intelligent automated replies.
 
 ### 🌦️ Weather Tracking System
 
-A semester project based on Data Structures and Algorithms for managing and tracking weather-related data.
+Semester software project built using data structures and algorithms where users enter any city or country to fetch current weather via an external weather API.
 
-**Python · Data Structures · Algorithms**
+**Python · Data Structures & Algorithms · Data Processing · Weather API**
 
 <a href="https://github.com/mfahadsaleem001/5th_semster_project_DSA">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -208,9 +201,9 @@ A semester project based on Data Structures and Algorithms for managing and trac
 
 ### 📝 NoteGenius AI — AI Study Assistant
 
-AI-powered study assistant for processing educational documents and generating useful study content.
+AI-powered study assistant that processes notes, PDFs, and slides for students to generate short, medium, and detailed summaries, MCQ quizzes, and wrong-answer explanations.
 
-**Python · Flask · Gemini API · NLP**
+**Python · Google Gemini API · NLP · HTML · CSS**
 
 <a href="https://github.com/mfahadsaleem001/AI-Notes-Summarizer">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -220,9 +213,9 @@ AI-powered study assistant for processing educational documents and generating u
 
 ### 👥 Employee Manager
 
-Employee management application for organizing and managing employee information.
+Python-based employee management application focused on organizing and managing employee records.
 
-**Python · Flask · Database**
+**Python**
 
 <a href="https://github.com/mfahadsaleem001/employee-manager">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -232,9 +225,9 @@ Employee management application for organizing and managing employee information
 
 ### 🛒 NovaCart — E-Commerce Web Application
 
-Flask-based e-commerce application with product management and database integration.
+Web-based e-commerce application for product browsing, shopping, and backend functionality built with Flask and SQLite, basic payment features, and AI-assisted frontend.
 
-**Python · Flask · SQLite · SQL**
+**Python · Flask · SQLite · HTML · CSS**
 
 <a href="https://github.com/mfahadsaleem001/NovaCart">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -244,9 +237,9 @@ Flask-based e-commerce application with product management and database integrat
 
 ### 🎯 Career Compass AI
 
-AI-powered career assistance application designed to provide intelligent career guidance.
+AI-based career planning system where students enter their education level and requirements to receive future education and career suggestions.
 
-**Python · AI · NLP · Generative AI**
+**Python · AI**
 
 <a href="https://github.com/mfahadsaleem001/careercompass-ai">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
@@ -256,7 +249,7 @@ AI-powered career assistance application designed to provide intelligent career 
 
 ### 📚 Novel Scraper & Web-Based Novel Reader
 
-Full-stack novel scraping and reading platform with a web-based reading experience.
+Full-stack novel platform combining Python web scraping with a browser-based interface for browsing and reading novels.
 
 **Python · Web Scraping · HTML · CSS · JavaScript**
 
@@ -268,7 +261,7 @@ Full-stack novel scraping and reading platform with a web-based reading experien
 
 ---
 
-# 📜 Certifications
+# 📜 CERTIFICATIONS
 
 <div align="center">
 
@@ -277,29 +270,29 @@ Full-stack novel scraping and reading platform with a web-based reading experien
 
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/Glaxit%20Internship%20Certificate.png" width="340" alt="Glaxit AI Specialist Internship Certificate"/>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/Glaxit%20Internship%20Certificate.png" width="340" alt="AI Engineer Internship — Glaxit Software House"/>
 
 <br><br>
 
-<b>Glaxit Software House</b>
+<b>AI Engineer Internship</b>
 
 <br>
 
-AI Specialist Internship Certificate
+Glaxit Software House
 
 </td>
 
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/remote-internship-certificate.png" width="340" alt="Developers Hub Remote Internship Certificate"/>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/remote-internship-certificate.png" width="340" alt="Backend Developer Internship — Developers Hub Corporation"/>
 
 <br><br>
 
-<b>Developers Hub Corporation</b>
+<b>Backend Developer Internship</b>
 
 <br>
 
-Remote Internship Completion Certificate
+Developers Hub Corporation
 
 </td>
 
@@ -309,7 +302,7 @@ Remote Internship Completion Certificate
 
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/introduction-to-generative-ai-certificate.png" width="340" alt="Introduction to Generative AI Certificate"/>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/introduction-to-generative-ai-certificate.png" width="340" alt="Introduction to Generative AI — Simplilearn (Google Cloud)"/>
 
 <br><br>
 
@@ -317,23 +310,23 @@ Remote Internship Completion Certificate
 
 <br>
 
-Certificate
+Simplilearn (Google Cloud)
 
 </td>
 
 <td align="center" width="50%">
 
 <a href="https://github.com/mfahadsaleem001/mfahadsaleem001/blob/main/assets/certificates/AI%20With%20Python_Certificate.pdf">
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/AI%20With%20Python_Certificate.png" width="340" alt="AI With Python Certificate"/>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/AI%20With%20Python_Certificate.png" width="340" alt="Artificial Intelligence with Python — DigiSkills"/>
 </a>
 
 <br><br>
 
-<b>AI With Python</b>
+<b>Artificial Intelligence with Python</b>
 
 <br>
 
-Certification
+DigiSkills
 
 </td>
 
@@ -344,19 +337,11 @@ Certification
 
 ---
 
-# 📚 Currently Learning
-
-<div align="center">
-
-`Advanced ML` · `Deep Learning` · `NLP` · `Generative AI` · `LLMs` · `AI Agents` · `Docker` · `AI Deployment`
-
-</div>
-
 # 🤝 Let's Connect
 
 <div align="center">
 
-### Interested in AI, Python, Software Engineering or building something useful?
+### Building practical software and intelligent applications with Python & AI
 
 <br>
 
@@ -365,7 +350,7 @@ Certification
 </a>
 
 <a href="mailto:mfahadsaleem001@gmail.com">
-<img src="https://img.shields.io/badge/✉%20GET%20IN%20TOUCH-EA4335?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/✉%20mfahadsaleem001@gmail.com-EA4335?style=for-the-badge&logoColor=white"/>
 </a>
 
 <br><br>
@@ -384,7 +369,7 @@ Certification
 
 <div align="center">
 
-### 💡 Building Intelligent Solutions with Python & AI
+### 💡 Muhammad Fahad Saleem · BS Software Engineering (University of Haripur)
 
 <br>
 
