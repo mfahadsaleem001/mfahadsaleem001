@@ -74,11 +74,43 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 
 <div align="center">
 
-**Programming Languages:** Python, C++  
-**Backend Development:** Flask, FastAPI  
-**Databases:** SQL, SQLite, PostgreSQL  
-**Machine Learning:** Scikit-learn, TensorFlow, PyTorch  
-**Development Tools:** Git, GitHub  
+### 💻 Programming Languages & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,flask,fastapi"/>
+</p>
+
+**Programming Languages:** Python, C++ · **Backend Development:** Flask, FastAPI
+
+<br>
+
+### 🤖 Machine Learning & AI
+
+<p>
+<img src="https://skillicons.dev/icons?i=scikitlearn,tensorflow,pytorch"/>
+</p>
+
+**Machine Learning:** Scikit-learn, TensorFlow, PyTorch
+
+<br>
+
+### 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite,postgres,mysql"/>
+</p>
+
+**Databases:** SQL, SQLite, PostgreSQL
+
+<br>
+
+### ⚙️ Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github"/>
+</p>
+
+**Development Tools:** Git, GitHub
 
 </div>
 
@@ -291,7 +323,9 @@ Certificate
 
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/ai-with-python-certificate.png" width="340" alt="AI With Python Certificate"/>
+<a href="https://github.com/mfahadsaleem001/mfahadsaleem001/blob/main/assets/certificates/AI%20With%20Python_Certificate.pdf">
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/AI%20With%20Python_Certificate.png" width="340" alt="AI With Python Certificate"/>
+</a>
 
 <br><br>
 
@@ -353,6 +387,7 @@ Certification
 ### 💡 Building Intelligent Solutions with Python & AI
 
 <br>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:3B82F6,100:2563EB&height=120&section=footer"/>
 
 </div>
