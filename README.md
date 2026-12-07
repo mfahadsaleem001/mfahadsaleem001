@@ -53,20 +53,20 @@ I enjoy turning ideas into working products — from backend systems and APIs to
 
 **Remote · Dec 2025 – Feb 2026**
 
-* Developed backend functionality for an e-commerce application using **Python & Flask**
-* Worked with SQL and database integration
-* Implemented backend logic and API functionality
-* Used **Git & GitHub** for version control and collaboration
+- Developed backend functionality for an e-commerce application using **Python & Flask**
+- Worked with SQL and database integration
+- Implemented backend logic and API functionality
+- Used **Git & GitHub** for version control and collaboration
 
 ### 🤖 AI Specialist Intern — Glaxit Software House
 
 **On-site · Jun 2026 – Sep 2026**
 
-* Worked with Machine Learning, NLP and AI data pipelines
-* Built AI/ML APIs using **FastAPI**
-* Worked with **Docker-based model deployment and containerization**
-* Implemented automation, evaluation and monitoring workflows
-* Developed practical AI-focused solutions
+- Worked with Machine Learning, NLP and AI data pipelines
+- Built AI/ML APIs using **FastAPI**
+- Worked with **Docker-based model deployment and containerization**
+- Implemented automation, evaluation and monitoring workflows
+- Developed practical AI-focused solutions
 
 ---
 
@@ -285,39 +285,7 @@ Full-stack novel scraping and reading platform with a web-based reading experien
 
 <td align="center" width="50%">
 
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/remote-internship-certificate.png" width="320" alt="Developers Hub Remote Internship Certificate"/>
-
-<br><br>
-
-<b>Developers Hub Corporation</b>
-
-<br>
-
-Remote Internship Completion Certificate
-
-</td>
-
-<td align="center" width="50%">
-
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/introduction-to-generative-ai-certificate.png" width="320" alt="Introduction to Generative AI Certificate"/>
-
-<br><br>
-
-<b>Introduction to Generative AI</b>
-
-<br>
-
-Certificate
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" colspan="2">
-
-<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/Glaxit%20Internship%20Certificate.png" width="650" alt="Glaxit AI Specialist Internship Certificate"/>
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/Glaxit%20Internship%20Certificate.png" width="340" alt="Glaxit AI Specialist Internship Certificate"/>
 
 <br><br>
 
@@ -329,8 +297,57 @@ AI Specialist Internship Certificate
 
 </td>
 
+<td align="center" width="50%">
+
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/remote-internship-certificate.png" width="340" alt="Developers Hub Remote Internship Certificate"/>
+
+<br><br>
+
+<b>Developers Hub Corporation</b>
+
+<br>
+
+Remote Internship Completion Certificate
+
+</td>
+
 </tr>
 
+<tr>
+
+<td align="center" width="50%">
+
+<img src="https://raw.githubusercontent.com/mfahadsaleem001/mfahadsaleem001/main/assets/certificates/introduction-to-generative-ai-certificate.png" width="340" alt="Introduction to Generative AI Certificate"/>
+
+<br><br>
+
+<b>Introduction to Generative AI</b>
+
+<br>
+
+Certificate
+
+</td>
+
+<td align="center" width="50%">
+
+<br>
+
+### 🤖 AI With Python
+
+<br>
+
+<a href="https://github.com/mfahadsaleem001/mfahadsaleem001/blob/main/assets/certificates/AI%20With%20Python_Certificate.pdf">
+<img src="https://img.shields.io/badge/📄%20View%20Certificate%20PDF-2563EB?style=for-the-badge&logoColor=white"/>
+</a>
+
+<br><br>
+
+<b>AI With Python Certification</b>
+
+</td>
+
+</tr>
 </table>
 
 </div>
@@ -344,8 +361,6 @@ AI Specialist Internship Certificate
 `Advanced ML` · `Deep Learning` · `NLP` · `Generative AI` · `LLMs` · `AI Agents` · `Docker` · `AI Deployment`
 
 </div>
-
-
 
 # 🤝 Let's Connect
 
