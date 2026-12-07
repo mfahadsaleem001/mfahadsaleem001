@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:3B82F6,100:4F46E5&height=230&section=header&text=Muhammad%20Fahad%20Saleem&desc=Software%20Engineer%20%C2%B7%20AI%20%26%20Python%20Developer%20%C2%B7%20AI%20%26%20ML%20Enthusiast&descAlignY=58&fontSize=38&fontColor=ffffff&descSize=17&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:3B82F6,100:4F46E5&height=230&section=header&text=Muhammad%20Fahad%20Saleem&desc=Software%20Engineer%20-%20AI%20and%20Python%20Developer%20-%20AI%20and%20ML%20Enthusiast&descAlignY=58&fontSize=38&fontColor=ffffff&descSize=17&animation=fadeIn&fontAlignY=35"/>
 
 <p>
   <a href="https://mfahadsaleem001.github.io/portfolio/">
